@@ -1,6 +1,6 @@
 # Job Application Automation System
 
-## Assignment for JP IT Staffing LLC
+
  # Project
 This project demonstrates an automated job application workflow using Node.js
 ### Features
